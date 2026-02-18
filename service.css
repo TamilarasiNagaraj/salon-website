@@ -1,0 +1,41 @@
+/* SERVICE PAGE */
+.service-page {
+    background: #fff;
+    padding: 70px 0;
+}
+
+.service-subtitle {
+    color: #777;
+    max-width: 750px;
+}
+
+/* BIG CARDS */
+.service-big-card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    
+    height: 100%;
+}
+
+.service-big-card img {
+    border-radius: 10px;
+    margin-bottom: 14px;
+    height: 260px;
+    width: 870px;
+}
+
+.service-big-card h4 {
+    font-weight: 700;
+}
+
+.service-big-card p {
+    color: #666;
+    font-size: 15px;
+}
+
+.price {
+    color: #ED2B7D;
+    font-weight: 600;
+    margin-top: 8px;
+}

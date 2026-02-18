@@ -1,0 +1,28 @@
+.confirm-page{
+    background:#fff;
+    padding:70px 0;
+}
+
+/* form width */
+.booking-form{
+    max-width:700px;
+}
+
+/* inputs */
+.booking-form label{
+    font-weight:500;
+    margin-bottom:6px;
+}
+
+.booking-form .form-control{
+    border-radius:10px;
+    padding:12px;
+    border:1px solid #ddd;
+    box-shadow:0 6px 14px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.booking-form .form-control:focus{
+    border-color:#ED2B7D;
+    box-shadow:0 0 0 .15rem rgba(237,43,125,.25);
+}

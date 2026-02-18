@@ -1,0 +1,52 @@
+/* ABOUT PAGE */
+.about-page {
+    background: #fff;
+    padding: 70px 0;
+}
+
+.about-subtitle {
+    color: #777;
+    max-width: 750px;
+}
+
+.about-text {
+    color: #555;
+    line-height: 1.7;
+    max-width: 850px;
+}
+
+.founder-img {
+    max-width: 260px;
+    border-radius: 14px;
+    margin-top: 20px;
+}
+/* SALON GALLERY */
+.salon-gallery {
+    background: #fff;
+    padding: 70px 0;
+}
+
+.gallery-img {
+    border-radius: 14px;
+    transition: 0.3s;
+    width: 100%;
+    height: 180px;
+}
+
+.gallery-img:hover {
+    transform: scale(1.04);
+}
+/* TEAM */
+.team-card img {
+    border-radius: 14px;
+    transition: 0.3s;
+    width: 160px;
+}
+
+.team-card small {
+    color: #888;
+}
+
+.team-card:hover img {
+    transform: scale(1.05);
+}

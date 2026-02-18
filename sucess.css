@@ -1,0 +1,33 @@
+.success-page{
+    background:#fff;
+    padding:90px 0;
+}
+
+.success-img{
+    width:100%;
+    max-width:700px;
+    border-radius:18px;
+    box-shadow:0 12px 30px rgba(0,0,0,.18);
+}
+
+.success-text{
+    color:#666;
+    max-width:600px;
+    margin:auto;
+}
+/* BOOKING DETAILS */
+.booking-details{
+    max-width:800px;
+    margin:auto;
+    border-top:1px solid #eee;
+    padding-top:30px;
+}
+
+.booking-details small{
+    color:#999;
+}
+
+.detail-value{
+    font-weight:600;
+    margin-top:4px;
+}

@@ -1,0 +1,75 @@
+/* HERO IMAGE */
+.service-hero{
+    background:#fff;
+    padding:50px 0;
+}
+
+.hero-img{
+    width:100%;
+    border-radius:16px;
+    box-shadow:0 12px 28px rgba(0,0,0,.18);
+}
+
+/* DETAILS */
+.service-details{
+    padding:60px 0;
+    max-width:800px;
+}
+
+.service-text{
+    color:#666;
+    line-height:1.7;
+    margin-top:10px;
+}
+
+.price-box{
+    margin-top:15px;
+    font-weight:600;
+    color:#ED2B7D;
+    font-size:18px;
+}
+/* INFO SECTION */
+.service-info{
+    padding:60px 0;
+    max-width:900px;
+}
+
+.service-desc{
+    color:#666;
+    line-height:1.7;
+    margin-top:10px;
+}
+
+/* BENEFITS */
+.benefits-list{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.benefit-item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#ED2B7D;
+    font-weight:500;
+}
+
+.icon{
+    background:#f1e9ec;
+    padding:8px 10px;
+    border-radius:8px;
+}
+
+/* DETAILS */
+.details-box{
+    display:flex;
+    gap:80px;
+    border-top:1px solid #eee;
+    padding-top:15px;
+}
+
+.detail-value{
+    font-weight:600;
+    margin-top:4px;
+}

@@ -1,0 +1,53 @@
+.schedule-page{
+    background:#f4f1f2;
+    padding:70px 0;
+}
+
+/* calendar box */
+.calendar{
+    background:white;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    margin-bottom:20px;
+}
+
+/* month title */
+.month{
+    font-weight:700;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+/* weekday row */
+.days-header,
+.dates{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    text-align:center;
+    gap:10px;
+}
+
+.days-header span{
+    font-weight:600;
+    color:#888;
+}
+
+/* dates */
+.dates span{
+    padding:8px 0;
+    border-radius:50%;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.dates span:hover{
+    background:#eee;
+}
+
+/* selected date */
+.dates span.active{
+    background:#ED2B7D;
+    color:white;
+    font-weight:600;
+}

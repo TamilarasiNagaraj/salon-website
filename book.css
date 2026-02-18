@@ -1,0 +1,31 @@
+/* ROW SPACING */
+.service-row{
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* PRICE BUTTON */
+.price-btn{
+    background:#eee;
+    border:none;
+    padding:8px 18px;
+    border-radius:8px;
+    font-weight:600;
+    margin-top:8px;
+    transition:.3s;
+}
+
+.price-btn.active{
+    background:#ED2B7D;
+    color:white;
+    box-shadow:0 6px 14px rgba(237,43,125,.35);
+}
+
+/* IMAGE */
+.booking-img{
+    width:100%;
+    max-width:360px;
+    height: 160px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+}
